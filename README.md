@@ -17,7 +17,7 @@ The script clones the repo to `~/nixos-config`, generates this machine's hardwar
 After that, rebuild with:
 
 ```sh
-cd ~/nixos-config && sudo nixos-rebuild switch --flake .#laptop
+cd ~/nixos-config && nixos-rebuild switch --sudo --flake .#laptop
 ```
 
 ## Layout

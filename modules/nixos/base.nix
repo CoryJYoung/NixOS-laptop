@@ -51,8 +51,8 @@
       ];
 
       environment.shellAliases = {
-        rebuild = "sudo nixos-rebuild switch --flake ~/nixos-config#laptop";
-        rebuild-test = "sudo nixos-rebuild test --flake ~/nixos-config#laptop";
+        rebuild = "nixos-rebuild switch --sudo --flake ~/nixos-config#laptop";
+        rebuild-test = "nixos-rebuild test --sudo --flake ~/nixos-config#laptop";
         update = "nix flake update --flake ~/nixos-config && rebuild";
       };
 
