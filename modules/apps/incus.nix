@@ -1,7 +1,8 @@
 {
-  flake.modules.nixos.incus = {
+  flake.modules.nixos.incus = { pkgs, ... }: {
     virtualisation.incus = {
       enable = true;
+      package = pkgs.incus; # feature release (module default is incus-lts)
       ui.enable = true; # web UI at https://localhost:8443 (optional)
 
       # First-time setup that `incus admin init` would otherwise ask about
